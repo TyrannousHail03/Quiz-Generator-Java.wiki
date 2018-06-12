@@ -1,1 +1,0 @@
-[https://youtu.be/WsmcofT0GjY](v1.0.0 Demo)

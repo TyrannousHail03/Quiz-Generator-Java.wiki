@@ -1,1 +1,1 @@
-`<iframe width="560" height="315" src="https://www.youtube.com/embed/WsmcofT0GjY" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>`
+[https://youtu.be/WsmcofT0GjY](v1.0.0 Demo)
